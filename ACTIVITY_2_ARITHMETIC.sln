@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ACTIVITY_2_ARITHMETIC", "ACTIVITY_2_ARITHMETIC\ACTIVITY_2_ARITHMETIC.csproj", "{BC1865AE-18C1-4D3A-8C70-B7870A7A71D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC1865AE-18C1-4D3A-8C70-B7870A7A71D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC1865AE-18C1-4D3A-8C70-B7870A7A71D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC1865AE-18C1-4D3A-8C70-B7870A7A71D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC1865AE-18C1-4D3A-8C70-B7870A7A71D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7A3AE7B-5193-4A3C-AB0B-CA9802D35191}
+	EndGlobalSection
+EndGlobal
